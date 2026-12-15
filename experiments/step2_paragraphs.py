@@ -11,7 +11,6 @@ for i, p in enumerate(paragraphs):
     print(f"{i:3} | {words:4} words | {preview!r}")
 
 for i, p in enumerate(paragraphs):
-    fences = p.count("```")
-    if fences > 2:
+    if p.count("```") == 1:
         print(i, repr(p[:80]))
 print("finished exploration")
