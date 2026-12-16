@@ -2,3 +2,4 @@ vectors.npy
 chunks.json
 .venv/
 .DS_Store
+index/.
