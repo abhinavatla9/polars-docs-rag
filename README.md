@@ -48,7 +48,4 @@ _Filled in during Session 4._
 | Baseline (≈200-word chunks) | – | – |
 | Changed chunk size | – | – |
 
-## Learning journal
-My notes, predictions and mistakes from each session are in [`journal/`](journal/).
-
 ---

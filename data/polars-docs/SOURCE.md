@@ -1,0 +1,1 @@
+Content from the Polars user guide (https://docs.pola.rs/user-guide/), MIT License. Fetched with scripts/fetch_docs.py.
