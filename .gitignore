@@ -3,3 +3,4 @@ chunks.json
 .venv/
 .DS_Store
 index/.
+.env
