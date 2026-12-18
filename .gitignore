@@ -4,3 +4,5 @@ chunks.json
 .DS_Store
 index/.
 .env
+.vscode/
+__pycache__
