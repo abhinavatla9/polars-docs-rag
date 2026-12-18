@@ -24,12 +24,8 @@ def retrieve(question, k=3):
     context_from_docs = []
     for n in top_n:
         if similarity[n] > min_score:
-            print(similarity[n])
             context_from_docs.append(chunks[n])
-        else:
-            print(similarity[n])
-            context_from_docs.append("No data found for this question in docs")
-    print(context_from_docs)
+    # print(context_from_docs)
     return context_from_docs
 
 if __name__ == "__main__":
