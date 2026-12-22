@@ -15,7 +15,7 @@ for file in index_files:
     else:
         vector = np.load(index_path/f"{file}")
 
-def retrieve(question, min_score=0.4, k=3):
+def retrieve(question, min_score=0.35, k=3):
     enc_q = model.encode(question)
     similarity = vector @ enc_q
     similarity_sort = np.argsort(similarity)
@@ -24,7 +24,6 @@ def retrieve(question, min_score=0.4, k=3):
     for n in top_n:
         if similarity[n] > min_score:
             context_from_docs.append(chunks[n])
-    # print(context_from_docs)
     return context_from_docs
 
 if __name__ == "__main__":
