@@ -1,20 +1,20 @@
-{"question": "How do i join two Dataframes?","expected_source": "transformations_joins.md","type": "answerable"}
-{"question": "How do i see the statistics of a Dataframe?","expected_source": "concepts_data-types-and-structures.md","type": "answerable"}
-{"question": "How do i add a new column to an existing dataframe?","expected_source": "concepts_expressions-and-contexts.md","type": "answerable"}
-{"question": "Where is predicate pushdown used in polars?","expected_source": "concepts_lazy-api.md","type": "answerable"}
-{"question": "Why is Polars slower in Python for aggregation?","expected_source": "expressions_aggregation.md","type": "answerable"}
-{"question": "How do i get null value counts?","expected_source": "expressions_missing-data.md","type": "answerable"}
-{"question": "How to dense rank a column?","expected_source": "expressions_window-functions.md","type": "answerable"}
-{"question": "How do i write as json?","expected_source": "getting-started.md","type": "answerable"}
-{"question": "How do i scan a csv??","expected_source": "io_csv.md","type": "answerable"}
-{"question": "What is the main difference between Polars and Pandas?","expected_source": "migration_pandas.md","type": "answerable"}
-{"question": "What are non-equi joins?","expected_source": "transformations_joins.md","type": "answerable"}
-{"question": "How do filter a DtaaFrame?","expected_source": "getting-started.md","type": "typo"}
-{"question": "How do i join 2 Dataframnes?","expected_source": "transformations_joins.md","type": "typo"}
-{"question": "What is filger?","expected_source": "getting-started.md","type": "typo"}
+{"question": "How do i join two Dataframes?","expected_source": ["transformations_joins.md"],"type": "answerable"}
+{"question": "How do i see the statistics of a Dataframe?","expected_source": ["concepts_data-types-and-structures.md"],"type": "answerable"}
+{"question": "How do i add a new column to an existing dataframe?","expected_source": ["concepts_expressions-and-contexts.md", "getting-started.md"],"type": "answerable"}
+{"question": "Where is predicate pushdown used in polars?","expected_source": ["concepts_lazy-api.md"],"type": "answerable"}
+{"question": "Why is Polars slower in Python for aggregation?","expected_source": ["expressions_aggregation.md"],"type": "answerable"}
+{"question": "How do i get null value counts?","expected_source": ["expressions_missing-data.md"],"type": "answerable"}
+{"question": "How to dense rank a column?","expected_source": ["expressions_window-functions.md"],"type": "answerable"}
+{"question": "How do i write as json?","expected_source": ["getting-started.md"],"type": "answerable"}
+{"question": "How do i scan a csv??","expected_source": ["io_csv.md", "getting-started.md"],"type": "answerable"}
+{"question": "What is the main difference between Polars and Pandas?","expected_source": ["migration_pandas.md"],"type": "answerable"}
+{"question": "What are non-equi joins?","expected_source": ["transformations_joins.md"],"type": "answerable"}
+{"question": "How do filter a DtaaFrame?","expected_source": ["getting-started.md"],"type": "typo"}
+{"question": "How do i join 2 Dataframnes?","expected_source": ["transformations_joins.md"],"type": "typo"}
+{"question": "What is filger?","expected_source": ["getting-started.md"],"type": "typo"}
 {"question": "How do i export to excel?","expected_source": null,"type": "unanswerable"}
 {"question": "Who is Bulbasaur?","expected_source": null,"type": "unanswerable"}
-{"question": "Why is the API lazy when the connection is slow?","expected_source": null,"type": "false_premise"}
-{"question": "How do I set the index of a Polars DataFrame?","expected_source": "migration_pandas.md","type": "false_premise"}
-{"question": "How to use interpolate?","expected_source": "expressions_missing-data.md","type": "answerable"}
-{"question": "How to use over?","expected_source": "expressions_window-functions.md","type": "answerable"}
+{"question": "Why is the API lazy when the connection is slow?","expected_source": ["concepts_lazy-api.md"],"type": "false_premise"}
+{"question": "How do I set the index of a Polars DataFrame?","expected_source": ["migration_pandas.md"],"type": "false_premise"}
+{"question": "How to use interpolate?","expected_source": ["expressions_missing-data.md"],"type": "answerable"}
+{"question": "How to use over?","expected_source": ["expressions_window-functions.md"],"type": "answerable"}

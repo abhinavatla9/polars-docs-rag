@@ -7,7 +7,6 @@ from tabulate import tabulate
 index_path = Path(__file__).resolve().parents[2]/"index"
 index_files = ["chunks.json", "vectors.npy"]
 model = SentenceTransformer("all-MiniLM-L6-v2")
-min_score = 0.4
 
 for file in index_files:
     if file.endswith(".json"):
@@ -16,7 +15,7 @@ for file in index_files:
     else:
         vector = np.load(index_path/f"{file}")
 
-def retrieve(question, k=3):
+def retrieve(question, min_score=0.4, k=3):
     enc_q = model.encode(question)
     similarity = vector @ enc_q
     similarity_sort = np.argsort(similarity)
