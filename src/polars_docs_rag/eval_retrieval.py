@@ -36,15 +36,6 @@ def run_eval(question, min_score=0.4):
         result.append(row)
     return result
 
-# result_re = run_eval(question, 0.5)
-# print(tabulate(result_re, headers="keys", tablefmt="grid"))
-# count = 0
-# for res in result_re:
-#     if res["hit"] == True:
-#         count += 1
-
-# print(f"hits: {count}/{len(result_re)}")
-# print(f"accuracy: {count/len(result_re):.0%}")
 
 if __name__ == "__main__":
     threshold = [0.30, 0.35, 0.40, 0.45, 0.50]
@@ -52,7 +43,6 @@ if __name__ == "__main__":
     results = []
     for min_val in threshold:
         results_from_eval = run_eval(question, min_val)
-        # print(results_from_eval)
         w_source = 0
         hits = 0
         wo_source = 0
