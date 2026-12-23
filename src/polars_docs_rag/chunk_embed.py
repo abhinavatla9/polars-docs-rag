@@ -16,7 +16,7 @@ def chunk_page(text, source):
     paragraphs = text.split("\n\n")
     for paragraph in paragraphs:
         words = len(paragraph.split())
-        if words <= 120:
+        if words <= max_words:
             cleaned_up_paras.append(paragraph)
         else:
             cleaned_up_paras.extend(split_big_paragraph(paragraph))
@@ -34,8 +34,8 @@ def chunk_page(text, source):
     chunk.append({"source": source, "text": "\n\n".join(basket)})
 
     for c in chunk:
-        if (len(c["text"].split())) > 120:
-            print(f"{source} has a chunk exceeding 120 words: {c["text"]!r:.80}, word count {len(c["text"].split())}")
+        if (len(c["text"].split())) > max_words:
+            print(f"{source} has a chunk exceeding {max_words} words: {c["text"]!r:.80}, word count {len(c["text"].split())}")
     return chunk
 
 def split_big_paragraph(text):
